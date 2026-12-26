@@ -3,8 +3,8 @@ import type { Product } from '../types'
 export const products: Product[] = [
   {
     id: 'p01',
-    slug: 'picadillo-mixto-de-cerdo',
-    name: 'Picadillo mixto de cerdo',
+    slug: 'picadillo',
+    name: 'Picadilloo',
     description: 'Picadillo mixto de cerdo. Producto disponible en TCP Maria Vargas con entrega a domicilio en La Habana.',
     presentation: 'Unidad',
     categoryId: 'carnes',
