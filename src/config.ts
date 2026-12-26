@@ -1,15 +1,15 @@
 export const BUSINESS = {
-  name: 'TCP Maria Vargas',
-  legalName: 'TCP Maria Vargas',
+  name: 'LAS MARAVILLA',
+  legalName: 'TCP LAS MARAVILLAS',
   tagline: 'Todo lo que necesitas para tu hogar, en un solo lugar',
   shortDescription:
     'Alimentos, bebidas y productos de aseo seleccionados con cuidado para las familias cubanas. Compra desde tu teléfono y recibe en casa o recoge en el local.',
-  address: 'Calle 23 No. 456, entre 6 y 8, Vedado, Plaza de la Revolución, La Habana',
-  addressShort: 'Vedado, La Habana',
+  address: 'Calle 1',
+  addressShort: 'dolores, La Habana',
   phone: '+53 5 467 6775',
   phoneRaw: '5354676775',
   email: 'ventas@tcpmariavargas.cu',
-  whatsapp: '5354676775',
+  whatsapp: '5359429283',
   hours: [
     { days: 'Lunes a sábado', time: '8:00 a. m. – 7:00 p. m.' },
     { days: 'Domingos y feriados', time: '8:00 a. m. – 1:00 p. m.' },
@@ -33,4 +33,4 @@ export const CURRENCY_STORAGE_KEY = 'lacosecha.currency.v1'
 export const ORDERS_STORAGE_KEY = 'lacosecha.orders.v1'
 
 export const WHATSAPP_MESSAGE =
-  'Hola, estoy interesado en los productos de TCP Maria Vargas.'
+  'Hola, estoy interesado en los productos de TCP LAS MARAVILLAS.'
